@@ -1,5 +1,5 @@
-export const dynamic = "force-dynamic";
 "use client";
+export const dynamic = "force-dynamic";
 import { useState } from "react";
 import type { GeneratedTestSuite } from "@/types";
 import { LoadingState } from "@/components/ui/Loading";
